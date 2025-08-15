@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kitchen 34 Menu</title>
+  <!-- Tailwind CSS via CDN for styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font "Inter" for a clean look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+    }
+    /* This is the new custom CSS for the background image */
+    .bg-image {
+      background-image: url('https://placehold.co/1920x1080/000000/000000?text=');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 p-4 bg-image">
+  
+  <!-- A semi-transparent overlay to ensure text readability -->
+  <div class="absolute inset-0 bg-black opacity-50"></div>
+
+  <!-- Main content container, now with a higher z-index to be on top of the overlay -->
+  <div class="relative z-10 max-w-4xl mx-auto bg-white rounded-xl shadow-2xl p-6 md:p-10 my-8">
+    
+    <!-- Restaurant Header -->
+    <header class="text-center mb-10">
+      <h1 class="text-5xl font-extrabold text-gray-900 mb-2">KITCHEN 34</h1>
+      <p class="text-xl text-gray-600">FAMILY RESTAURANT</p>
+      <p class="text-md text-gray-500 mt-2">INDIAN · CHINESE · TANDOOR · BARBEQUE</p>
+    </header>
+
+    <!-- BREAK FAST Section -->
+    <section class="mb-10">
+      <h2 class="text-3xl font-bold text-gray-800 border-b-2 border-orange-500 pb-2 mb-6">BREAK FAST</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chappathi</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">10</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Paratha</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">10</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Urulsi Veg. Peas Stew</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">40</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Egg Roast</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">30</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Nadan Chicken Curry</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">130</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- LUNCH Section -->
+    <section class="mb-10">
+      <h2 class="text-3xl font-bold text-gray-800 border-b-2 border-orange-500 pb-2 mb-6">LUNCH</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Biriyani</h3>
+          <p class="text-gray-500 mt-1">Chicken</p>
+          <p class="text-gray-500">Mutton</p>
+          <p class="text-gray-500">Beef</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">140 / 250 / 155</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Fried Rice</h3>
+          <p class="text-gray-500 mt-1">Vegetable</p>
+          <p class="text-gray-500">Egg</p>
+          <p class="text-gray-500">Chicken</p>
+          <p class="text-gray-500">Mixed</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">110 / 120 / 140 / 155</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Noodles</h3>
+          <p class="text-gray-500 mt-1">Vegetable</p>
+          <p class="text-gray-500">Egg</p>
+          <p class="text-gray-500">Chicken</p>
+          <p class="text-gray-500">Mixed</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">110 / 120 / 140 / 150</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Beef Masala</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">150</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chicken Manchurian</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">140</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chicken 65</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">140</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chilly Paneer</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">140</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- DINNER Section -->
+    <section class="mb-10">
+      <h2 class="text-3xl font-bold text-gray-800 border-b-2 border-orange-500 pb-2 mb-6">DINNER</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Nann</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">20/30</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Rotti</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">20/30</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Kuboos</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">10</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Paratha</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">10</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chapathi</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">10</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Other DINNER Items -->
+    <section class="mb-10">
+      <h2 class="text-3xl font-bold text-gray-800 border-b-2 border-orange-500 pb-2 mb-6">CURRIES & BARBEQUE</h2>
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Butter Chicken</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">160</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">B.D.F</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">160</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Mutton Masala</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">230</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Chilly Chicken</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">140</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">Mushroom Masala</h3>
+          <span class="block text-orange-600 font-bold text-lg mt-2">130</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">AL-FAHAM</h3>
+          <p class="text-gray-500 mt-1">Quarter</p>
+          <p class="text-gray-500">Half</p>
+          <p class="text-gray-500">Full</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">110 / 220 / 440</span>
+        </div>
+        
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">BAR-B-QUE</h3>
+          <p class="text-gray-500 mt-1">Quarter</p>
+          <p class="text-gray-500">Half</p>
+          <p class="text-gray-500">Full</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">120 / 240 / 460</span>
+        </div>
+
+        <div class="bg-gray-50 rounded-lg p-5 shadow-sm hover:shadow-md transition-shadow duration-300">
+          <h3 class="text-xl font-semibold text-gray-700">TANDOOR</h3>
+          <p class="text-gray-500 mt-1">Quarter</p>
+          <p class="text-gray-500">Half</p>
+          <p class="text-gray-500">Full</p>
+          <span class="block text-orange-600 font-bold text-lg mt-2">110 / 220 / 440</span>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Footer with contact info -->
+    <footer class="text-center mt-10 border-t-2 border-gray-200 pt-6">
+      <p class="text-2xl font-bold text-green-600">YOU STAY AT HOME WE DELIVER!</p>
+      <p class="text-4xl font-extrabold text-green-600 mt-2">90 48 44 34 34</p>
+      <p class="text-lg text-gray-500 mt-4">PINNAKKANADU</p>
+    </footer>
+
+  </div>
+
+</body>
+</html>
